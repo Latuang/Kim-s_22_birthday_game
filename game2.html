@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/volume.css">
+</head>
+<body data-level="2" data-next="game3.html" data-prev="game1.html">
+  <div class="page-transition">
+    <div class="game-container">
+      <div class="ocean-bg" id="oceanBg"></div>
+      <div class="avatar" id="avatar">
+        <img src="avatr.png" alt="Fish avatar">
+      </div>
+      <div class="bubble-dog" id="bubbleDog">
+        <div class="bubble-dog-inner">
+          <img src="bubble.png" alt="" class="bubble-dog-bubble">
+          <img src="dog4.png" alt="Dog" class="bubble-dog-image">
+        </div>
+      </div>
+      <div class="nav-buttons">
+        <a href="game1.html" class="nav-btn back">← back</a>
+        <a href="game3.html" class="nav-btn next">next →</a>
+      </div>
+      <div class="controls" id="controls">
+        <button class="control-btn up" id="btnUp" aria-label="Up">W</button>
+        <div class="control-row">
+          <button class="control-btn left" id="btnLeft" aria-label="Left">A</button>
+          <button class="control-btn center" id="btnCenter"></button>
+          <button class="control-btn right" id="btnRight" aria-label="Right">D</button>
+        </div>
+        <button class="control-btn down" id="btnDown" aria-label="Down">S</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/volume.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/game2.js"></script>
+</body>
+</html>

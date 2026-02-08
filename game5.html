@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/card.css">
+  <link rel="stylesheet" href="css/volume.css">
+</head>
+<body data-level="5" data-next="" data-prev="game4.html" class="game5-page">
+  <div class="page-transition">
+    <h1 class="game5-title">HAPPY BIRTHDAY KIM!</h1>
+    <div class="game-container game5-with-card">
+      <div class="ocean-bg" id="oceanBg"></div>
+      <div class="avatar" id="avatar">
+        <img src="avatr.png" alt="Fish avatar">
+      </div>
+
+      <div class="card-wrapper">
+        <div class="card-closed" id="cardClosed">
+          <div class="card-cover">
+            <img src="Card_image.png" alt="Card" class="card-image">
+            <span class="card-label">Click to open</span>
+          </div>
+        </div>
+
+        <div class="card-open" id="cardOpen">
+          <div class="card-inner">
+            <div class="card-left" id="cardLeft">
+              <div class="card-content card-content-image">
+                <img src="couple1.png" alt="Us" class="card-left-image">
+              </div>
+              <button class="close-card-btn" id="closeCardBtn">Close</button>
+            </div>
+            <div class="card-right" id="cardRight">
+              <div class="card-content card-content-text">
+                <p class="display-text">You made it through the journey of being 21, now you're 22! Happy birthday Kim! I miss you a lot and wish I could give you a big kiss. You remain the best girlfriend and best friend. You make long distance a lot easier :) Thank you for being so understanding and sweet. You're exceptionally smart, creative, and beautiful. I hope being 22 comes with amazing opportunities, community, fulfillment. If you need anything, I'll always be by your side &lt;3</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="nav-buttons">
+        <a href="game4.html" class="nav-btn back">← back</a>
+        <span class="nav-spacer"></span>
+      </div>
+      <div class="controls" id="controls">
+        <button class="control-btn up" id="btnUp" aria-label="Up">W</button>
+        <div class="control-row">
+          <button class="control-btn left" id="btnLeft" aria-label="Left">A</button>
+          <button class="control-btn center" id="btnCenter"></button>
+          <button class="control-btn right" id="btnRight" aria-label="Right">D</button>
+        </div>
+        <button class="control-btn down" id="btnDown" aria-label="Down">S</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/volume.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/card.js"></script>
+</body>
+</html>

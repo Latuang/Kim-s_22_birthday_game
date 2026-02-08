@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/volume.css">
+</head>
+<body data-level="1" data-next="game2.html" data-prev="">
+  <div class="page-transition">
+    <div class="game-container">
+      <div class="ocean-bg" id="oceanBg"></div>
+      <div class="avatar" id="avatar">
+        <img src="avatr.png" alt="Fish avatar">
+      </div>
+      <div class="collectibles" id="fishEggs">
+        <div class="fish-egg" data-egg="0"></div>
+        <div class="fish-egg" data-egg="1"></div>
+        <div class="fish-egg" data-egg="2"></div>
+        <div class="fish-egg" data-egg="3"></div>
+        <div class="fish-egg" data-egg="4"></div>
+        <div class="fish-egg" data-egg="5"></div>
+      </div>
+      <div class="nav-buttons">
+        <span class="nav-spacer"></span>
+        <a href="game2.html" class="nav-btn next">next →</a>
+      </div>
+      <div class="controls" id="controls">
+        <button class="control-btn up" id="btnUp" aria-label="Up">W</button>
+        <div class="control-row">
+          <button class="control-btn left" id="btnLeft" aria-label="Left">A</button>
+          <button class="control-btn center" id="btnCenter"></button>
+          <button class="control-btn right" id="btnRight" aria-label="Right">D</button>
+        </div>
+        <button class="control-btn down" id="btnDown" aria-label="Down">S</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/volume.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/game1.js"></script>
+</body>
+</html>

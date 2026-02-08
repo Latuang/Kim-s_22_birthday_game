@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/volume.css">
+  <link rel="stylesheet" href="css/birthday_popup.css">
+</head>
+<body data-level="4" data-next="game5.html" data-prev="game3.html">
+  <div class="page-transition">
+    <div class="game-container">
+      <div class="ocean-bg" id="oceanBg"></div>
+      <div class="avatar" id="avatar">
+        <img src="avatr.png" alt="Fish avatar">
+      </div>
+      <div class="nav-buttons nav-buttons-game4">
+        <a href="game3.html" class="nav-btn back" id="navBack">← back</a>
+        <a href="game5.html" class="nav-portal" id="navNext" aria-label="Next">
+          <img src="portal.png" alt="Portal">
+        </a>
+      </div>
+      <div class="controls" id="controls">
+        <button class="control-btn up" id="btnUp" aria-label="Up">W</button>
+        <div class="control-row">
+          <button class="control-btn left" id="btnLeft" aria-label="Left">A</button>
+          <button class="control-btn center" id="btnCenter"></button>
+          <button class="control-btn right" id="btnRight" aria-label="Right">D</button>
+        </div>
+        <button class="control-btn down" id="btnDown" aria-label="Down">S</button>
+      </div>
+    </div>
+  </div>
+  <div class="birthday-popup-overlay" id="birthdayPopup">
+    <div class="birthday-popup">
+      <div class="birthday-popup-header">
+        <div class="birthday-popup-snoopy">
+          <img src="snoopy-love.gif" alt="Snoopy">
+        </div>
+        <p class="birthday-popup-message">WAIT, before proceeding, list 3 things you want for your birthday.</p>
+      </div>
+      <div class="birthday-popup-inputs">
+        <input type="text" id="wish1" placeholder="1.">
+        <input type="text" id="wish2" placeholder="2.">
+        <input type="text" id="wish3" placeholder="3.">
+      </div>
+      <button type="button" class="birthday-popup-finish" id="birthdayFinish">Finish</button>
+    </div>
+  </div>
+  <script src="js/volume.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/game4.js"></script>
+</body>
+</html>

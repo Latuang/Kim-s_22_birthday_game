@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Popup Inputs - Game 4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: #0d2840;
+      color: #fff;
+      padding: 48px 24px;
+      min-height: 100vh;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      font-size: 0.95rem;
+      color: #8ab4d8;
+      margin-bottom: 32px;
+    }
+    .input-row {
+      padding: 16px 20px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border-left: 4px solid #4a9fd4;
+    }
+    .input-row .label {
+      font-size: 0.85rem;
+      color: #8ab4d8;
+      margin-bottom: 4px;
+    }
+    .input-row .value {
+      font-size: 1.1rem;
+      word-break: break-word;
+    }
+    .empty {
+      color: #6b8ba3;
+      font-style: italic;
+      padding: 24px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 10px;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #6b8ba3;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Game 4 Popup – Birthday Wishes</h1>
+    <p class="subtitle">All text inputs from the birthday popup</p>
+    <div id="inputsContainer"></div>
+    <p class="meta" id="meta"></p>
+  </div>
+  <script>
+    (function () {
+      var container = document.getElementById('inputsContainer');
+      var meta = document.getElementById('meta');
+      try {
+        var raw = localStorage.getItem('birthdayWishes');
+        if (!raw) {
+          container.innerHTML = '<p class="empty">No inputs saved yet. Complete the Game 4 popup and click Finish to store the wishes here.</p>';
+          meta.textContent = '';
+          return;
+        }
+        var data = JSON.parse(raw);
+        container.innerHTML =
+          '<div class="input-row"><div class="label">1.</div><div class="value">' + (data.wish1 || '(empty)') + '</div></div>' +
+          '<div class="input-row"><div class="label">2.</div><div class="value">' + (data.wish2 || '(empty)') + '</div></div>' +
+          '<div class="input-row"><div class="label">3.</div><div class="value">' + (data.wish3 || '(empty)') + '</div></div>';
+        meta.textContent = 'Saved: ' + (data.timestamp ? new Date(data.timestamp).toLocaleString() : 'Unknown');
+      } catch (e) {
+        container.innerHTML = '<p class="empty">Could not load inputs.</p>';
+        meta.textContent = '';
+      }
+    })();
+  </script>
+</body>
+</html>

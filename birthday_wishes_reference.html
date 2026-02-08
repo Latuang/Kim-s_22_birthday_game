@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birthday Wishes Reference</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: #0d2840;
+      color: #fff;
+      padding: 40px;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+    h1 { font-size: 1.5rem; margin-bottom: 20px; }
+    .wish { padding: 12px; background: rgba(255,255,255,0.1); border-radius: 8px; margin-bottom: 10px; }
+    .empty { color: #888; font-style: italic; }
+    .meta { font-size: 0.85rem; color: #aaa; margin-top: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Birthday Wishes (Reference)</h1>
+  <div id="wishesContainer"></div>
+  <p class="meta" id="meta"></p>
+  <script>
+    (function () {
+      var container = document.getElementById('wishesContainer');
+      var meta = document.getElementById('meta');
+      try {
+        var raw = localStorage.getItem('birthdayWishes');
+        if (!raw) {
+          container.innerHTML = '<p class="empty">No wishes saved yet. Complete the Game 4 popup to store wishes.</p>';
+          return;
+        }
+        var data = JSON.parse(raw);
+        container.innerHTML =
+          '<div class="wish">1. ' + (data.wish1 || '') + '</div>' +
+          '<div class="wish">2. ' + (data.wish2 || '') + '</div>' +
+          '<div class="wish">3. ' + (data.wish3 || '') + '</div>';
+        meta.textContent = 'Saved: ' + (data.timestamp ? new Date(data.timestamp).toLocaleString() : 'Unknown');
+      } catch (e) {
+        container.innerHTML = '<p class="empty">Could not load wishes.</p>';
+      }
+    })();
+  </script>
+</body>
+</html>

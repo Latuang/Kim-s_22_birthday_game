@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Adventure</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/volume.css">
+</head>
+<body data-level="3" data-next="game4.html" data-prev="game2.html">
+  <div class="page-transition">
+    <div class="game-container">
+      <div class="game3-hint-bubble">To free sausage, collect all the yummy seafood</div>
+      <div class="ocean-bg" id="oceanBg"></div>
+      <div class="avatar" id="avatar">
+        <img src="avatr.png" alt="Fish avatar">
+      </div>
+      <div class="dog-cage" id="dogCage">
+        <div class="dog-freed-wrapper">
+          <img src="dog2.png" alt="Dog" class="dog-image">
+          <div class="dog-speech" id="dogSpeech">Thank you Kim for freeing meeeee</div>
+        </div>
+        <img src="closed_gate.png" alt="Cage" class="cage-overlay closed" id="cageOverlay">
+        <img src="open_cage.png" alt="Open cage" class="cage-overlay open" id="openCageOverlay">
+      </div>
+      <div class="collectibles" id="sushiCollectibles">
+        <div class="sushi-item" data-sushi="0" data-type="sushi1"></div>
+        <div class="sushi-item" data-sushi="1" data-type="sushi1"></div>
+        <div class="sushi-item" data-sushi="2" data-type="sushi2"></div>
+        <div class="sushi-item" data-sushi="3" data-type="sushi2"></div>
+        <div class="sushi-item" data-sushi="4" data-type="sushi3"></div>
+        <div class="sushi-item" data-sushi="5" data-type="sushi3"></div>
+      </div>
+      <div class="nav-buttons nav-buttons-game3">
+        <a href="game2.html" class="nav-btn back" id="navBack">← back</a>
+        <span class="nav-spacer"></span>
+      </div>
+      <div class="controls" id="controls">
+        <button class="control-btn up" id="btnUp" aria-label="Up">W</button>
+        <div class="control-row">
+          <button class="control-btn left" id="btnLeft" aria-label="Left">A</button>
+          <button class="control-btn center" id="btnCenter"></button>
+          <button class="control-btn right" id="btnRight" aria-label="Right">D</button>
+        </div>
+        <button class="control-btn down" id="btnDown" aria-label="Down">S</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/volume.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/game3.js"></script>
+</body>
+</html>
